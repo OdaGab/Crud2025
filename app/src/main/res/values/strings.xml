@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Crud</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="button_save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+</resources>
